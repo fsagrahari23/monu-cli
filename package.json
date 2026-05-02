@@ -1,0 +1,19 @@
+{
+  "name": "monu-cli2",
+  "version": "1.0.3",
+  "description": "A simple CLI tool to scaffold an Express.js REST API with MongoDB, Swagger docs, request validation, and centralized error handling.",
+  "main": "index.js",
+  "bin": {
+    "monu-cli2": "bin/index.js"
+  },
+  "keywords": [
+    "utility",
+    "npm",
+    "express",
+    "mongoose",
+    "setup"
+  ],
+  "author": "CatchMeIfYouCan",
+  "license": "ISC",
+  "type": "commonjs"
+}
